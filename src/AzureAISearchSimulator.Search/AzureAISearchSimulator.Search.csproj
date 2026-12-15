@@ -18,9 +18,9 @@
     <PackageReference Include="Lucene.Net.Facet" Version="4.8.0-beta00018" />
     <PackageReference Include="Lucene.Net.Highlighter" Version="4.8.0-beta00018" />
     <PackageReference Include="Lucene.Net.Suggest" Version="4.8.0-beta00018" />
-    <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.0" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-    <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.1" />
     <!-- Vector Search (HNSW) -->
     <PackageReference Include="HNSW" Version="26.9.5494" />
     <!-- Pinned: HNSW brings in a vulnerable transitive MessagePack (CVE-2026-48502, fixed in 3.1.7) -->
