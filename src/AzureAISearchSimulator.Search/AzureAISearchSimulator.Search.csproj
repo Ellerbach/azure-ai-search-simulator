@@ -22,7 +22,7 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="11.0.1" />
     <!-- Vector Search (HNSW) -->
-    <PackageReference Include="HNSW" Version="26.9.5494" />
+    <PackageReference Include="HNSW" Version="26.12.9686" />
     <!-- Pinned: HNSW brings in a vulnerable transitive MessagePack (CVE-2026-48502, fixed in 3.1.7) -->
     <PackageReference Include="MessagePack" Version="4.1.1" />
     <!-- Local Embedding Models (ONNX) -->
