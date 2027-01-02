@@ -11,7 +11,7 @@ pandas>=3.1.1
 numpy>=2.5.5
 
 # Environment variable loading
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 
 # Jupyter notebook support
 jupyter>=1.1.1
